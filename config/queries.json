@@ -1,0 +1,35 @@
+{
+  "_comment": "Define the research questions sent to each NotebookLM notebook during each pipeline run. These should be open-ended questions that surface useful insights for content creation. Rotate or expand them over time.",
+
+  "audience_research": [
+    "What are the biggest frustrations or pain points my audience experiences?",
+    "What language and specific phrases does my audience use to describe their problems?",
+    "What does my audience believe that most experts or outsiders get wrong?",
+    "What does my audience secretly want but rarely say out loud?",
+    "What transformation or outcome is my audience ultimately working toward?"
+  ],
+
+  "platform_research": [
+    "What types of posts consistently get the highest engagement on this platform?",
+    "What hook formats and opening lines perform best here?",
+    "What post lengths and structures work best for this platform right now?",
+    "What does the algorithm reward on this platform — and what does it suppress?",
+    "What are the biggest mistakes creators make when posting on this platform?"
+  ],
+
+  "voice_and_tone": [
+    "What makes my writing voice distinctive compared to others in this space?",
+    "What emotional register works best for my audience — and when?",
+    "What kinds of stories or examples resonate most with my readers?",
+    "What tone shifts have worked well in my highest-performing content?",
+    "What should I never say or do in my writing — what breaks my voice?"
+  ],
+
+  "topic_research": [
+    "What is the most counterintuitive or surprising insight in this research?",
+    "What data points or statistics would genuinely stop someone mid-scroll?",
+    "What trend or shift is underway that most people in this space haven't noticed yet?",
+    "What tension or contradiction exists in this topic that makes for a compelling post?",
+    "What question does my audience have that almost nobody is answering well?"
+  ]
+}

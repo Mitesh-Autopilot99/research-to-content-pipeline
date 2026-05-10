@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+venv/
+
+# Environment and secrets
+.env
+*.env
+.env.local
+
+# NotebookLM auth cache (contains your Google session — never commit this)
+.notebooklm/
+notebooklm_auth/
+playwright_state/
+auth_state.json
+
+# Output (personal content — don't publish)
+output/
+
+# Processed feedback (personal)
+feedback/processed/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

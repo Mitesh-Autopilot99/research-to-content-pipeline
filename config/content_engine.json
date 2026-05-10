@@ -1,0 +1,58 @@
+{
+  "_comment": "Configure this file to match your platform, format, and content preferences.",
+
+  "platform": {
+    "name": "LinkedIn",
+    "_options": ["LinkedIn", "X / Twitter", "Substack", "Instagram", "Newsletter", "Blog", "Threads"],
+    "post_format": "single_post",
+    "_format_options": ["single_post", "thread", "carousel_script", "newsletter_section", "long_form"],
+    "max_length_chars": 3000,
+    "include_hashtags": true,
+    "hashtag_count": 3,
+    "include_cta": true
+  },
+
+  "content": {
+    "posts_per_run": 1,
+    "versions_per_post": 2,
+    "topic_rotation": "auto",
+    "_rotation_options": ["auto", "manual", "fixed"],
+    "focus_notebook": "topic_research"
+  },
+
+  "voice": {
+    "style_descriptor": "Direct, insight-driven, and human. No corporate fluff.",
+    "_examples": [
+      "Conversational and punchy",
+      "Academic but accessible",
+      "Opinionated and contrarian",
+      "Warm, encouraging, and practical"
+    ],
+    "pov": "first_person",
+    "use_storytelling": true,
+    "avoid": ["passive voice", "buzzwords", "excessive emojis", "generic advice"]
+  },
+
+  "output": {
+    "format": "csv",
+    "_format_options": ["csv", "markdown", "json", "txt"],
+    "output_dir": "output/",
+    "filename_prefix": "posts",
+    "include_metadata": true,
+    "columns": ["date", "version", "hook", "body", "cta", "hashtags", "source_notebook", "raw_insight"]
+  },
+
+  "ai": {
+    "provider": "anthropic",
+    "_provider_options": ["anthropic", "openai"],
+    "model": "claude-opus-4-5",
+    "temperature": 0.8
+  },
+
+  "schedule": {
+    "enabled": false,
+    "time": "08:30",
+    "timezone": "local",
+    "_note": "Set enabled to true after configuring your scheduler. See docs/SETUP.md."
+  }
+}

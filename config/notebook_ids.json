@@ -1,0 +1,26 @@
+{
+  "_comment": "Replace these placeholder IDs with your actual NotebookLM notebook IDs. Find them in the URL when you open a notebook: notebooklm.google.com/notebooklm?project=YOUR_ID",
+
+  "notebooks": {
+    "audience_research": {
+      "id": "YOUR_NOTEBOOK_ID_HERE",
+      "description": "Research about your target audience — their problems, language, behaviours, frustrations",
+      "example": "e.g. 'indie hackers building SaaS', 'first-time home buyers', 'climate researchers'"
+    },
+    "platform_research": {
+      "id": "YOUR_NOTEBOOK_ID_HERE",
+      "description": "Research about the platform you're posting on — what performs, formats, norms",
+      "example": "e.g. LinkedIn algorithm research, X/Twitter thread formats, Substack growth tactics"
+    },
+    "voice_and_tone": {
+      "id": "YOUR_NOTEBOOK_ID_HERE",
+      "description": "Your voice reference — examples of writing you admire, your past best-performing posts, tone guidelines",
+      "example": "e.g. 'direct and opinionated', 'warm and educational', 'technical but accessible'"
+    },
+    "topic_research": {
+      "id": "YOUR_NOTEBOOK_ID_HERE",
+      "description": "Your subject matter research — the actual content domain you're writing about",
+      "example": "e.g. AI tools, personal finance, climate policy, B2B sales"
+    }
+  }
+}

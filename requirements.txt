@@ -1,0 +1,10 @@
+# Core pipeline dependencies
+notebooklm-py>=0.1.0
+playwright>=1.40.0
+
+# AI providers — install the one you're using
+anthropic>=0.25.0
+# openai>=1.30.0  # Uncomment if using OpenAI
+
+# Utilities
+python-dotenv>=1.0.0
