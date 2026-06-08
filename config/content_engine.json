@@ -42,10 +42,10 @@
     "columns": ["date", "version", "hook", "body", "cta", "hashtags", "source_notebook", "raw_insight"]
   },
 
-  "ai": {
-    "provider": "anthropic",
+"ai": {
+    "provider": "openai",
     "_provider_options": ["anthropic", "openai"],
-    "model": "claude-opus-4-5",
+    "model": "gpt-4o",
     "temperature": 0.8
   },
 
