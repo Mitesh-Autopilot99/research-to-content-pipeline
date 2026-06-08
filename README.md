@@ -110,7 +110,7 @@ research-to-content-pipeline/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/research-to-content-pipeline.git
+git clone https://github.com/Mitesh-Autopilot99/research-to-content-pipeline.git
 cd research-to-content-pipeline
 ```
 
@@ -176,7 +176,7 @@ See [docs/FEEDBACK_LOOP.md](docs/FEEDBACK_LOOP.md) for details.
 
 - Python 3.9+
 - A Google account with access to [NotebookLM](https://notebooklm.google.com/)
-- [`notebooklm-py`](https://github.com/ramnes/notion-sdk-py) installed and authenticated
+- [`notebooklm-py`](https://github.com/kennethjiang/notebooklm-py) installed and authenticated
 - An Anthropic API key (Claude) or OpenAI API key (GPT-4) — configurable
 
 ---
